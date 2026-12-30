@@ -16,3 +16,4 @@ data/raw/*.xlsx
 Thumbs.db
 .vscode/
 .idea/
+.history/
