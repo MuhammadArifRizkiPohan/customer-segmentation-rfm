@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw dataset (auto-downloaded via src/data_loader.py)
+data/raw/*.xlsx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,101 @@
+{
+  "project": "Customer Segmentation for Personalized Retail Marketing",
+  "use_case": "AC-06",
+  "team_id": "A25-CS334",
+  "dataset": "UCI Online Retail Dataset",
+  "snapshot_date": "2011-12-10",
+  "cleaning_stats": {
+    "initial_rows": 541909,
+    "missing_customer_id_rows": 135080,
+    "cancelled_invoice_rows": 8905,
+    "non_positive_qty_or_price_rows": 40,
+    "final_rows": 397884,
+    "rows_removed": 144025,
+    "pct_retained": 73.42,
+    "unique_customers": 4338,
+    "unique_invoices": 18532,
+    "date_min": "2010-12-01 08:26:00",
+    "date_max": "2011-12-09 12:50:00",
+    "total_revenue": 8911407.9
+  },
+  "feature_cols": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "n_customers": 4338,
+  "total_revenue": 8911407.9,
+  "n_clusters": 4,
+  "random_state": 42,
+  "inertia_k4": 4092.1443,
+  "silhouette_score_k4": 0.6162,
+  "pca_explained_variance_ratio": [
+    0.555,
+    0.3025
+  ],
+  "pca_total_variance_explained": 0.8575,
+  "cluster_remap": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3
+  },
+  "cluster_profiles": {
+    "0": {
+      "cluster": 0,
+      "segment": "Active Regular",
+      "count": 3054,
+      "pct_customers": 70.4,
+      "total_revenue": 4150536.51,
+      "pct_revenue": 46.58,
+      "mean_recency": 43.7,
+      "mean_frequency": 3.68,
+      "mean_monetary": 1359.05,
+      "median_recency": 32.0,
+      "median_frequency": 3.0,
+      "median_monetary": 829.3
+    },
+    "1": {
+      "cluster": 1,
+      "segment": "At Risk",
+      "count": 1067,
+      "pct_customers": 24.6,
+      "total_revenue": 512818.85,
+      "pct_revenue": 5.75,
+      "mean_recency": 248.08,
+      "mean_frequency": 1.55,
+      "mean_monetary": 480.62,
+      "median_recency": 243.0,
+      "median_frequency": 1.0,
+      "median_monetary": 310.47
+    },
+    "2": {
+      "cluster": 2,
+      "segment": "VIP / Big Spender",
+      "count": 13,
+      "pct_customers": 0.3,
+      "total_revenue": 1655398.08,
+      "pct_revenue": 18.58,
+      "mean_recency": 7.38,
+      "mean_frequency": 82.54,
+      "mean_monetary": 127338.31,
+      "median_recency": 2.0,
+      "median_frequency": 63.0,
+      "median_monetary": 117379.63
+    },
+    "3": {
+      "cluster": 3,
+      "segment": "Loyalist",
+      "count": 204,
+      "pct_customers": 4.7,
+      "total_revenue": 2592654.46,
+      "pct_revenue": 29.09,
+      "mean_recency": 15.5,
+      "mean_frequency": 22.33,
+      "mean_monetary": 12709.09,
+      "median_recency": 5.0,
+      "median_frequency": 19.0,
+      "median_monetary": 8037.73
+    }
+  }
+}
